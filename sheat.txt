@@ -93,6 +93,8 @@ spenMinutes = spenMinutes + 10 | kan skrivas som spenMinutes += 10 för att retu
 console.log(spenMinutes) returnerar 30 
 går även att använda spenMinutes++ vilket betyder: spenMinutes = spenMinutes + 1 
 -- funkar också för att tag bort 1
+
+Math.round() = gå till närmaste heltal användbart med %
 -------------------------------------------------------------------------------------------------------------
 liknande / bra att komma ihåg saker:
 5===5 kommer ge värdet true (denna gemför typen också)
