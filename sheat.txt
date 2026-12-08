@@ -1,5 +1,5 @@
 Datatyper = beskriver datatyp vi använder
--String = bokstäver (denna är enbart typescript ej java)
+-String = bokstäver (denna är enbart typescript ej javascript)
 -number = numeriskt värde 
 -boolean = sant eller falskt (true/false) (1=sant 0=false övriga siffror blir sant)
 -null = inget värde avsaknat värde
