@@ -9,7 +9,7 @@
     "build": "npx tsc",
     "start": "node dist/main.js",
     "watch": "tsc --watch",
-    "start-test": "node dist/Test.js"
+    "start-demo": "node dist/Test.js"
   },
   "devDependencies": {
     "typescript": "^7.0.2"
