@@ -3,11 +3,12 @@ const Task: string[] = [
   "practise css",
   "learn git",
   "read documentation",
-  "update portfolio",
+  "remove this!",
 ];
+/* task add första if för att inte skapa något vid tom tasklist */
 
-Task.includes("update portfolio");
-if (Task.includes("update portfolio")) {
+if (Task.length === 0) {
+} else if (Task.includes("update portfolio")) {
   console.log(
     `Task already exist at value ${Task.indexOf("update portfolio")}`,
   );
@@ -15,20 +16,32 @@ if (Task.includes("update portfolio")) {
   Task.push("update portfolio");
 }
 
-const taskToRemove = "practise css";
+/* task remove */
+
+const taskToRemove = "remove this!";
 const index = Task.indexOf(taskToRemove);
 
-if (index !== -1) {
-  Task.splice(index, 1);
-} else {
+if (Task.length === 0) {
+} else if (index === -1) {
   console.log("no task to remove");
+} else {
+  Task.splice(index, 1);
 }
-
+/* task search */
+if (Task.length === 0) {
+} else if (Task.includes("learn git")) {
+  console.log(`task found at row ${Task.indexOf("learn git")}`);
+} else {
+  console.log("task not found");
+}
+console.log("=========================");
 console.log("Task Tracker");
-console.log("----------------");
+console.log("=========================");
 for (let i = 0; i < Task.length; i++) {
   console.log(`${i + 1}. ${Task[i]}`);
 }
-
+if (Task.length === 0) {
+  console.log("no task available");
+}
 console.log("----------------------");
-console.log(`Total task: ${Task.length}`);
+console.log(`Total tasks: ${Task.length}`);
