@@ -1,0 +1,122 @@
+-------------------------------------------------------------------------------------------------------------
+function = skapar en custom funktion utöver de som finns som vi styr till att 
+gör det vi vill.
+enklaste sättet att skapa detta är function declaration som ser ut som 
+följande ex:
+function variabel():void{ <--- void i detta fall då vi inte vill returnera ett värde
+    console.log("Hello")
+}
+
+variabeln(); <----- detta anropar funktionen för att köra koden inne i funktionen
+                    går att göra hur många gånger som helst
+
+-------------------------------------------------------------------------------------------------------------
+olika typer av funktioner alla dessa kommer dubbla värdet 5 bara olika sätt att skapa funktionen
+ex: function declaration
+function variabel(value: number): number{
+    return value * 2;
+}
+console.log(variabel(5)); 
+
+ex2: funtion expression (anonym funktion)
+const variabel = function (value: number): number{
+    return value * 2;
+}
+console.log(variabel(5)); 
+
+ex3,1: arrow functions (mordenast) där => betyder funktion
+const variabel = (value: number): number =>{
+    return variabel * 2;
+}
+console.log(variabel(5));
+
+ex3,2:denna går att förkorta där den endast behöver returnera 1 värde
+const variabel = (value: number): number => value * 2;
+console.log(variabel(5));
+
+-------------------------------------------------------------------------------------------------------------
+return = matar ut/ skickar tillbaka värdet vid tillkallning av funktionen
+ex:
+function variabel(a: number, b: number): number{
+    return a + b;
+}
+
+const resultat = variabeln(20, 30); 
+console.log(resultat); <---- kommer addera och returnera 50
+
+call back = funktion som använder sig av en funktion
+ex:
+function variabel(): void{
+    console.log("Hello")
+}
+function exectute(callback: () => void): void{
+    callback();
+}
+exectute(variabel);
+-------------------------------------------------------------------------------------------------------------
+scope = "siktet" 
+ex: function calculateTotal(price: number, quantity: number): number {
+    const Total = price * quantity;
+
+    return Total;
+}
+console.log(calculateTotal(100,3));
+
+console.log(Total) <--- kommer inte hittas då den är utanför funktionens scope
+för att få den att hitta behöver vi skapa en let variabel för att spara Total
+som går att ändra
+ex: let Total: number = 0; <-- så ändrar vi 0 med våran funktion
+-------------------------------------------------------------------------------------------------------------
+array metoder:
+forEach:
+formatted:
+map:is a collection that stores key-value pairs, where keys and values can be of any type.
+It maintains the insertion order of keys and provides 
+methods to add, retrieve, check, remove, and clear entries, ensuring efficient management of key-value data.
+filter: filtrera en array med funktion
+startsWith: vid filtrering peka på en ett visst element som måste finnas
+sort: sorteras i bokstavsordning
+toSorted: skapa en variabel sedan array.toSorted(); denna rör inte om ursprungliga
+ascending: const variable = variabel2.toSorted((a, b) => a - b) använder vi för numbers
+decending: const variable = variabel2.toSorted((a, b) => b - a) använder vi för numbers
+
+-------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------
+
